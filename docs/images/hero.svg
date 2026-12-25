@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Fuzzy concept: staying close to the people you care about</title>
+  <desc id="d">Conceptual illustration, not a screenshot. Two people shown as avatars linked by a dashed line labeled distance, next to an abstract phone showing chat bubbles and a mood row.</desc>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fafafa"/></marker><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0a26"/><stop offset="1" stop-color="#0f3b4a"/></linearGradient></defs>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="1198" height="358" rx="22" fill="url(#bg)" stroke="#7a2e6a" stroke-width="2"/>
+  <circle cx="1000" cy="180" r="70" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="1000" cy="180" r="130" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="1000" cy="180" r="190" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="1000" cy="180" r="250" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <text x="64" y="150" font-size="76" font-weight="800" fill="#ffffff" text-anchor="start">Fuzzy</text>
+  <text x="64" y="198" font-size="28" font-weight="600" fill="#fbcfe8" text-anchor="start">Stay close, wherever you are.</text>
+  <text x="64" y="234" font-size="17" font-weight="400" fill="#f5d0fe" text-anchor="start">Chat · moods and notes · distance · touch</text>
+  <path d="M580 236 Q 680 110 790 128" stroke="#ffffff" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" fill="none"/>
+  <circle cx="560" cy="240" r="36" fill="#f472b6" stroke="#ffffff" stroke-width="3"/><circle cx="560" cy="232" r="10" fill="#ffffff"/><path d="M542 264 Q560 242 578 264 Z" fill="#ffffff"/>
+  <circle cx="810" cy="122" r="36" fill="#2dd4bf" stroke="#ffffff" stroke-width="3"/><circle cx="810" cy="114" r="10" fill="#ffffff"/><path d="M792 146 Q810 124 828 146 Z" fill="#ffffff"/>
+  <rect x="636" y="140" width="104" height="32" rx="16" fill="#18181b" stroke="#a1a1aa" stroke-width="1.5"/>
+  <text x="688" y="162" font-size="15" font-weight="600" fill="#fafafa" text-anchor="middle">distance</text>
+  <text x="560" y="296" font-size="14" font-weight="600" fill="#fbcfe8" text-anchor="middle">you</text>
+  <text x="810" y="178" font-size="14" font-weight="600" fill="#99f6e4" text-anchor="middle">them</text>
+  <rect x="900" y="40" width="200" height="280" rx="30" fill="#140a16" stroke="#e4e4e7" stroke-width="3"/><rect x="968" y="52" width="64" height="8" rx="4" fill="#52525b"/>
+  <rect x="918" y="84" width="118" height="34" rx="14" fill="#3f3f46"/><rect x="960" y="130" width="122" height="34" rx="14" fill="#f472b6"/><rect x="918" y="176" width="86" height="34" rx="14" fill="#3f3f46"/>
+  <circle cx="936" cy="240" r="13" fill="#f472b6"/>
+  <circle cx="974" cy="240" r="13" fill="#2dd4bf"/>
+  <circle cx="1012" cy="240" r="13" fill="#a78bfa"/>
+  <rect x="918" y="272" width="164" height="30" rx="15" fill="#27272a" stroke="#71717a" stroke-width="1.5"/>
+  <text x="64" y="332" font-size="12" font-weight="400" fill="#d4d4d8" text-anchor="start">Conceptual illustration, not a screenshot</text>
+  </g>
+</svg>
